@@ -1,0 +1,7 @@
+/* Captured-image coordinates and overlay share exactly the same aspect-ratio box. */
+.aura-snapshot { position: relative; width: 100%; overflow: hidden; background: var(--sz-obsidian); border: var(--sz-border-solid); }
+.aura-snapshot img, .aura-snapshot svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.aura-snapshot img { object-fit: fill; }
+.aura-snapshot svg { pointer-events: none; }
+.aura-snapshot rect { fill: rgb(98 217 197 / 8%); stroke: var(--sz-primary); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.aura-snapshot text { fill: var(--sz-mist-white); paint-order: stroke; stroke: var(--sz-obsidian); stroke-width: 5px; stroke-linejoin: round; font: 24px var(--sz-font-mono); }

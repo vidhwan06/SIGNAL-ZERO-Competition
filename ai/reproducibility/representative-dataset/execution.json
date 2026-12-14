@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "validator": "passed",
+  "report": {
+    "accepted": 150,
+    "rejected": 231,
+    "quarantined": 1,
+    "positive": 110,
+    "negative": 40,
+    "splitCounts": {
+      "train": 105,
+      "validation": 25,
+      "test": 20
+    },
+    "coverage": {
+      "perHouseBoxes": {
+        "0": 43,
+        "1": 48,
+        "2": 44
+      },
+      "objectShortSide640": {
+        "near": 83,
+        "medium": 30,
+        "distant": 22
+      },
+      "clippedObjects": 19,
+      "partiallyExternallyOccludedObjects": 127,
+      "multipleBuildingFrames": 25,
+      "chaseFrames": 18,
+      "negativeRequestedCategories": {
+        "riverbanks": 8,
+        "woodland": 8,
+        "roof-like-vegetation": 8,
+        "rocks": 8,
+        "roads": 8
+      },
+      "gates": {
+        "houses": true,
+        "sizes": true,
+        "clipped": true,
+        "externalOcclusion": true,
+        "multiple": true,
+        "chase": true,
+        "hardNegativeCategories": true
+      }
+    },
+    "rejectionReasons": {
+      "ambiguous": 148,
+      "near-dhash-mae": 1,
+      "composition-status": 72,
+      "illegal-camera": 10
+    },
+    "duplicateCheck": {
+      "comparisons": 11185,
+      "acceptedPairs": 11175,
+      "exactCrossSplitPairs": 0,
+      "nearAcceptedPairs": 0,
+      "policy": "all accepted pairs: exact original/model RGB; dHash Hamming<=6 AND 32x18 luma MAE<=8"
+    },
+    "generationSeconds": 131.29699999999139,
+    "capture": {
+      "failure": null,
+      "missedSlots": [],
+      "attempts": 14,
+      "boundsUnchanged": true,
+      "runKind": "targeted-recovery",
+      "gameplay": null,
+      "textureAudit": {
+        "decodedEmbeddedImages": 18,
+        "expectedEmbeddedImages": 18,
+        "loadedModels": [
+          "tree-03",
+          "tree-01",
+          "tree-02",
+          "sapling-01",
+          "bush-01",
+          "tree-04"
+        ],
+        "expectedModels": 6,
+        "complete": true
+      },
+      "frameTimingsMs": [
+        2346.2000000029802,
+        2673.0999999940395,
+        2951.8999999910593,
+        1562.2000000029802,
+        137.30000001192093,
+        1601.2999999970198,
+        1504.7000000029802,
+        1391,
+        133.5,
+        1450.9000000059605,
+        123.79999999701977,
+        1427.7999999970198,
+        1552.3999999910593,
+        1300.2999999970198
+      ],
+      "cspViolations": [],
+      "glErrors": [],
+      "assetFallbacks": [],
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+      "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "acceptedLighting": {
+        "ambient": 0.27,
+        "hemisphere": 0.74,
+        "directional": 2.18,
+        "direction": [
+          -44,
+          54,
+          -37
+        ],
+        "background": "#93acb3",
+        "fog": [
+          17,
+          285
+        ],
+        "environmentIntensity": 0.34,
+        "backgroundIntensity": 0.66
+      },
+      "renderer": {
+        "colorSpace": "srgb",
+        "toneMapping": 4,
+        "exposure": 1
+      },
+      "render": {
+        "calls": 73,
+        "triangles": 806081,
+        "textures": 51,
+        "geometries": 75
+      },
+      "protectedFilesUnchanged": true,
+      "sourceFilesUnchanged": true,
+      "cumulativeAttempts": 381,
+      "cumulativeSecondsBeforeAudit": 1354.324
+    },
+    "storageBytesBeforeManifest": 551306914,
+    "recoveryResources": {
+      "newAttempts": 14,
+      "cumulativeAttempts": 381,
+      "cumulativeSeconds": 1418.7673050670564,
+      "cumulativeBytes": 1719394898
+    }
+  },
+  "executionSeconds": 155.377,
+  "storageBytes": 553377726,
+  "cumulativeExecutionSeconds": 1418.846,
+  "cumulativeStorageBytes": 1719395077,
+  "originalPilotFilesUnchanged": true
+}

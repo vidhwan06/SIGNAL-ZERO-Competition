@@ -1,0 +1,31 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+.venv-openvino/
+.venv-yolo/
+.venv-openvino-convert/
+.venv-aura/
+.signal-zero-processes.json
+/yolo11n.pt
+__pycache__/
+*.py[cod]
+
+# AURA pilot inputs and generated model artifacts
+data/aura-pilot/
+runs/aura-vision/
+runs/aura-vision-openvino/
+/distribution/aura-vision-openvino/pilot-seed-422-clean/
+ai/training/outputs/

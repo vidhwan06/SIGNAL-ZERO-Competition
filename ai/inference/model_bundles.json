@@ -1,0 +1,12 @@
+{
+    "default":  "representative",
+    "representative":  {
+                           "directory":  "model",
+                           "sha256":  {
+                                          "best.xml":  "da9dc10ad21c8c66ef4c77ead94eb242407d67c2621ea2e12baf1e64387cde64",
+                                          "best.bin":  "e536d78dd3312270abfd939b35d0628c8ce34ee694febb55b62fc550c1ddf1e0",
+                                          "model_metadata.json":  "10b6b770506599ec02b4f761e2902993f0b9f5e9c320adccce513d43b8ea1d84",
+                                          "metadata.yaml":  "6ddffac69fa3fa577feaa668a66a01400553b79ff081b58dc4f647897fe4b79f"
+                                      }
+                       }
+}

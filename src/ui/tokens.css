@@ -1,0 +1,194 @@
+/* SIGNAL ZERO — AETHER Field Instrument System
+   Canonical tokens from the Stitch design system. Font assets are not bundled;
+   font stacks below use locally installed fonts and never require a network. */
+:root {
+  /* Core identity */
+  --sz-obsidian: #101B19;
+  --sz-deep-forest: #29483C;
+  --sz-graphite: #26312F;
+  --sz-brushed-titanium: #899895;
+  --sz-signal-turquoise: #62D9C5;
+  --sz-emergency-amber: #E7B96B;
+  --sz-mist-white: #E7EDE8;
+  --sz-critical-alert: #E46C60;
+
+  /* Semantic colors */
+  --sz-primary: var(--sz-signal-turquoise);
+  --sz-on-primary: #00201B;
+  --sz-primary-container: #005046;
+  --sz-on-primary-container: #B5FFF0;
+  --sz-secondary: var(--sz-emergency-amber);
+  --sz-on-secondary: #271900;
+  --sz-secondary-container: #5F4100;
+  --sz-on-secondary-container: #FFEED9;
+  --sz-tertiary: var(--sz-deep-forest);
+  --sz-on-tertiary: var(--sz-mist-white);
+  --sz-surface: var(--sz-obsidian);
+  --sz-on-surface: var(--sz-mist-white);
+  --sz-surface-container-low: #131E1C;
+  --sz-on-surface-container-low: var(--sz-mist-white);
+  --sz-surface-container: var(--sz-graphite);
+  --sz-on-surface-container: var(--sz-mist-white);
+  --sz-surface-container-high: #2E3A37;
+  --sz-on-surface-container-high: var(--sz-mist-white);
+  --sz-on-surface-muted: #A1AEAA;
+  --sz-outline: var(--sz-brushed-titanium);
+  --sz-outline-variant: #3E4947;
+  --sz-error: var(--sz-critical-alert);
+  --sz-on-error: #410002;
+  --sz-error-container: #640C0B;
+  --sz-on-error-container: #FFDAD5;
+  --sz-success: var(--sz-signal-turquoise);
+  --sz-warning: var(--sz-emergency-amber);
+  --sz-critical: var(--sz-critical-alert);
+
+  /* Typography: local-first, with metrically reasonable system fallbacks. */
+  --sz-font-headline: "Space Grotesk", "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --sz-font-body: Inter, "Segoe UI", Arial, sans-serif;
+  --sz-font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --sz-type-display-lg: 56px/62px var(--sz-font-headline);
+  --sz-type-display-lg-mobile: 32px/38px var(--sz-font-headline);
+  --sz-type-headline-lg: 36px/42px var(--sz-font-headline);
+  --sz-type-headline-lg-mobile: 26px/32px var(--sz-font-headline);
+  --sz-type-headline-md: 24px/30px var(--sz-font-headline);
+  --sz-type-title-md: 18px/24px var(--sz-font-headline);
+  --sz-type-body-md: 400 14px/21px var(--sz-font-body);
+  --sz-type-body-sm: 400 12px/18px var(--sz-font-body);
+  --sz-type-label-lg: 500 13px/18px var(--sz-font-body);
+  --sz-type-label-md: 500 12px/16px var(--sz-font-body);
+  --sz-type-label-sm: 500 11px/14px var(--sz-font-body);
+  --sz-type-mono-lg: 500 20px/24px var(--sz-font-mono);
+  --sz-type-mono-md: 500 13px/18px var(--sz-font-mono);
+  --sz-type-mono-sm: 400 11px/14px var(--sz-font-mono);
+
+  /* Industrial spacing grid */
+  --sz-space-1: 4px;
+  --sz-space-2: 8px;
+  --sz-space-3: 12px;
+  --sz-space-4: 16px;
+  --sz-space-6: 24px;
+  --sz-page-margin: 28px;
+  --sz-section-space: 40px;
+
+  /* Instrument geometry and borders */
+  --sz-radius-none: 0;
+  --sz-radius-sm: 2px;
+  --sz-radius: 4px;
+  --sz-radius-md: 6px;
+  --sz-radius-lg: 8px;
+  --sz-border-width: 1px;
+  --sz-border-solid: var(--sz-border-width) solid var(--sz-outline-variant);
+  --sz-border-hairline: var(--sz-border-width) solid rgb(62 73 71 / 72%);
+
+  /* Material-based elevation; restrained by design. */
+  --sz-elevation-flat: none;
+  --sz-elevation-raised: 0 4px 16px rgb(0 0 0 / 18%);
+  --sz-elevation-overlay: 0 12px 32px rgb(0 0 0 / 28%);
+  --sz-glass-background: rgb(16 27 25 / 78%);
+  --sz-glass-blur: 8px;
+
+  /* Motion */
+  --sz-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --sz-ease-decelerate: cubic-bezier(0.16, 1, 0.3, 1);
+  --sz-motion-state: 120ms;
+  --sz-motion-interaction: 180ms;
+  --sz-motion-hud-reveal: 240ms;
+  --sz-motion-scan-pulse: 420ms;
+  --sz-motion-mission-min: 320ms;
+  --sz-motion-mission-max: 450ms;
+}
+
+/* Shared primitives. Opt in explicitly by placing new UI inside .sz-ui. */
+.sz-ui {
+  color: var(--sz-on-surface);
+  font: var(--sz-type-body-md);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sz-ui *, .sz-ui *::before, .sz-ui *::after { box-sizing: border-box; }
+
+.sz-ui :where(button, [role="button"], a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--sz-signal-turquoise);
+  outline-offset: 3px;
+}
+
+.sz-ui :where(button, [role="button"]) {
+  min-height: 36px;
+  padding: 8px 14px;
+  border: var(--sz-border-solid);
+  border-radius: var(--sz-radius-sm);
+  background: var(--sz-surface-container);
+  color: var(--sz-on-surface);
+  font: var(--sz-type-label-md);
+  cursor: pointer;
+  transition: background-color var(--sz-motion-state) var(--sz-ease-standard),
+    border-color var(--sz-motion-state) var(--sz-ease-standard),
+    color var(--sz-motion-state) var(--sz-ease-standard),
+    opacity var(--sz-motion-state) var(--sz-ease-standard);
+}
+
+.sz-ui :where(button, [role="button"]):hover:not(:disabled) {
+  border-color: var(--sz-brushed-titanium);
+  background: var(--sz-surface-container-high);
+}
+.sz-ui :where(button, [role="button"]):disabled { opacity: .48; cursor: not-allowed; }
+.sz-ui .sz-button--primary {
+  border-color: var(--sz-signal-turquoise);
+  background: var(--sz-signal-turquoise);
+  color: var(--sz-on-primary);
+}
+.sz-ui .sz-button--primary:hover:not(:disabled) { background: #7AE4D2; border-color: #7AE4D2; }
+.sz-ui .sz-button--secondary { background: transparent; }
+
+.sz-ui .sz-panel {
+  border: var(--sz-border-solid);
+  border-radius: var(--sz-radius-sm);
+  background: var(--sz-surface-container);
+  color: var(--sz-on-surface);
+  box-shadow: var(--sz-elevation-flat);
+}
+.sz-ui .sz-panel--instrument {
+  border-color: rgb(137 152 149 / 32%);
+  background: var(--sz-glass-background);
+  -webkit-backdrop-filter: blur(var(--sz-glass-blur));
+  backdrop-filter: blur(var(--sz-glass-blur));
+}
+
+.sz-ui .sz-section-label {
+  color: var(--sz-on-surface-muted);
+  font: var(--sz-type-label-sm);
+  letter-spacing: .4px;
+  text-transform: uppercase;
+}
+.sz-ui .sz-telemetry {
+  color: var(--sz-on-surface);
+  font: var(--sz-type-mono-md);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.sz-ui .sz-telemetry--large { font: var(--sz-type-mono-lg); font-variant-numeric: tabular-nums lining-nums; }
+.sz-ui .sz-instrument-border { border: var(--sz-border-solid); }
+.sz-ui .sz-divider { height: 1px; border: 0; background: var(--sz-outline-variant); }
+
+.sz-ui .sz-status { display: inline-flex; align-items: center; gap: var(--sz-space-2); }
+.sz-ui .sz-status__marker { width: 8px; height: 8px; flex: 0 0 8px; border: 1px solid currentColor; }
+.sz-ui .sz-status--nominal { color: var(--sz-success); }
+.sz-ui .sz-status--nominal .sz-status__marker { border-radius: 50%; background: currentColor; }
+.sz-ui .sz-status--warning { color: var(--sz-warning); }
+.sz-ui .sz-status--warning .sz-status__marker { transform: rotate(45deg); }
+.sz-ui .sz-status--critical { color: var(--sz-critical); }
+.sz-ui .sz-status--critical .sz-status__marker { background: repeating-linear-gradient(135deg, currentColor 0 1px, transparent 1px 3px); }
+.sz-ui .sz-status__label { color: var(--sz-on-surface); font: var(--sz-type-label-md); }
+
+@media (max-width: 600px) {
+  .sz-ui { --sz-page-margin: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sz-ui *, .sz-ui *::before, .sz-ui *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "milestone": "SZ-04R.2",
+  "acquisitionDate": null,
+  "acquisitionDateNote": "Files were manually acquired by the operator before this validation pass; exact dates were not available.",
+  "license": "Mixed; see individual assets. Poly Haven CC0; vegetation reported CC BY 4.0, provenance verification pending.",
+  "licenseSource": null,
+  "validationStatus": "Prior operator texture checks retained. Operator reports six extracted GLBs passed glTF validation with zero errors and warnings. New local binary inspection, hashes, filesystem totals and browser decoding could not run under shell policy. Listed-size arithmetic reconciled in SZ-04R.2; this is not new filesystem verification.",
+  "assets": [
+    {
+      "identifier": "grass_ground",
+      "name": "Grass Ground",
+      "creator": "Charlotte Baglioni",
+      "sourceUrl": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://polyhaven.com/license",
+      "resolution": "1K",
+      "localFilenameNote": "Official asset identifier is grass_ground; the operator-supplied local filenames use the distinct stem grass_02.",
+      "files": [
+        {"map":"diffuse","format":"JPEG","path":"textures/terrain/grass/grass_02_diff_1k.jpg","expectedBytes":876584,"dimensions":"1024x1024 (1K; visual decode confirmed)","actualFormat":"JPEG","validation":"Read/decoded successfully; checksum not verified in this session"},
+        {"map":"normal (OpenGL / nor_gl)","format":"JPEG","path":"textures/terrain/grass/grass_02_nor_gl_1k.jpg","expectedBytes":1310516,"dimensions":"1024x1024 (1K; pending metadata check)","actualFormat":"JPEG","validation":"Pending checksum verification"},
+        {"map":"ARM","format":"JPEG","path":"textures/terrain/grass/grass_02_arm_1k.jpg","expectedBytes":896135,"dimensions":"1024x1024 (1K; pending metadata check)","actualFormat":"JPEG","validation":"Pending checksum verification"}
+      ]
+    },
+    {
+      "identifier": "gravel_road",
+      "name": "Gravel Road",
+      "creator": "Amal Kumar",
+      "sourceUrl": "https://polyhaven.com/a/gravel_road",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://polyhaven.com/license",
+      "resolution": "1K",
+      "files": [
+        {"map":"diffuse","format":"JPEG","path":"textures/roads/gravel-road/gravel_road_diff_1k.jpg","expectedBytes":684038,"dimensions":"1024x1024 (1K; visual decode confirmed)","actualFormat":"JPEG","validation":"Read/decoded successfully; checksum not verified in this session"},
+        {"map":"normal (OpenGL / nor_gl)","format":"JPEG","path":"textures/roads/gravel-road/gravel_road_nor_gl_1k.jpg","expectedBytes":983723,"dimensions":"1024x1024 (1K; pending metadata check)","actualFormat":"JPEG","validation":"Pending checksum verification"},
+        {"map":"ARM","format":"JPEG","path":"textures/roads/gravel-road/gravel_road_arm_1k.jpg","expectedBytes":358309,"dimensions":"1024x1024 (1K; pending metadata check)","actualFormat":"JPEG","validation":"Pending checksum verification"}
+      ]
+    },
+    {
+      "identifier": "forest_ground_04",
+      "name": "Forest Ground 04",
+      "creator": "Rob Tuytel (Photography, Processing); Rico Cilliers (Minor adjustment)",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://polyhaven.com/license",
+      "resolution": "1K",
+      "files": [
+        {"map": "diffuse", "format": "JPEG", "path": "textures/terrain/forest-ground/forest_ground_04_diff_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg", "expectedBytes": 1113899, "expectedMd5": "6ad9df4d731a238299806f739a26af83", "actualBytes": 1113899, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "50a4dda30875020c64385261aa7e00e2155b592302fa6794165f58fae73cbd2c", "md5Match": true, "validation": "Image opened successfully"},
+        {"map": "normal (OpenGL / nor_gl)", "format": "JPEG", "path": "textures/terrain/forest-ground/forest_ground_04_nor_gl_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_nor_gl_1k.jpg", "expectedBytes": 1326812, "expectedMd5": "a010a0802c2d9a930c6f00d3b1f196d2", "actualBytes": 1326812, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "9c3a0200e02ce40edffbbf9f5f623ef08ea9b1b7812b556182ec978f88887151", "md5Match": true, "validation": "Image opened successfully"},
+        {"map": "ARM", "format": "JPEG", "path": "textures/terrain/forest-ground/forest_ground_04_arm_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_arm_1k.jpg", "expectedBytes": 882694, "expectedMd5": "3fbb079d961f59b8fac7ec4f6dab9f20", "actualBytes": 882694, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "1dea651a5626530a08544804a616847bfb47b97bb93ecb8c84f13c4f1d498d83", "md5Match": true, "validation": "Image opened successfully"}
+      ],
+      "modificationHistory": "No modifications performed by this milestone; source quality preserved."
+    },
+    {
+      "identifier": "red_laterite_soil_stones",
+      "name": "Red Laterite Soil Stones",
+      "creator": "Amal Kumar",
+      "sourceUrl": "https://polyhaven.com/a/red_laterite_soil_stones",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://polyhaven.com/license",
+      "resolution": "1K",
+      "files": [
+        {"map": "diffuse", "format": "JPEG", "path": "textures/terrain/laterite-soil/red_laterite_soil_stones_diff_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_laterite_soil_stones/red_laterite_soil_stones_diff_1k.jpg", "expectedBytes": 906764, "expectedMd5": "f5d483e42da0c704f320b8c159ebca5e", "actualBytes": 906764, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "949cd648409b30e2267d89066965605d22dba4ce73d601673e155046c41e1219", "md5Match": true, "validation": "Image opened successfully"},
+        {"map": "normal (OpenGL / nor_gl)", "format": "JPEG", "path": "textures/terrain/laterite-soil/red_laterite_soil_stones_nor_gl_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_laterite_soil_stones/red_laterite_soil_stones_nor_gl_1k.jpg", "expectedBytes": 1494933, "expectedMd5": "08737e3b461efa2583c648fbb3472e84", "actualBytes": 1494933, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "05500e4daf8ce2d67ffaf1e5394453979cad016462c5aca917f2323b2b7cd11f", "md5Match": true, "validation": "Image opened successfully"},
+        {"map": "ARM", "format": "JPEG", "path": "textures/terrain/laterite-soil/red_laterite_soil_stones_arm_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_laterite_soil_stones/red_laterite_soil_stones_arm_1k.jpg", "expectedBytes": 1056919, "expectedMd5": "8f1a8b5d546c87d57ec2718ea072d8b0", "actualBytes": 1056919, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "74e2cbc1caf978746153738e9fe7310a522376689ffc14966b3008b3cf603549", "md5Match": true, "validation": "Image opened successfully"}
+      ],
+      "modificationHistory": "No modifications performed by this milestone; source quality preserved."
+    },
+    {
+      "identifier": "rock_ground_02",
+      "name": "Rock Ground 02",
+      "creator": "Rob Tuytel",
+      "sourceUrl": "https://polyhaven.com/a/rock_ground_02",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://polyhaven.com/license",
+      "resolution": "1K",
+      "files": [
+        {"map": "diffuse", "format": "JPEG", "path": "textures/terrain/rock-ground/rock_ground_02_diff_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_ground_02/rock_ground_02_diff_1k.jpg", "expectedBytes": 872985, "expectedMd5": "3820a229d3cb7a625f8e31a5b41c26df", "actualBytes": 872985, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "b3ea55a57b73f89de3ee43cc37f074b3a9fb8bca7301776139be0c5469564a11", "md5Match": true, "validation": "Image opened successfully"},
+        {"map": "normal (OpenGL / nor_gl)", "format": "JPEG", "path": "textures/terrain/rock-ground/rock_ground_02_nor_gl_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_ground_02/rock_ground_02_nor_gl_1k.jpg", "expectedBytes": 1380865, "expectedMd5": "11c91ded28ff24b887602a87c825dc14", "actualBytes": 1380865, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "2dbdc55716072d03d409dbd1f9ee9517d1210d2463e26e92bb0a12b81738e564", "md5Match": true, "validation": "Image opened successfully"},
+        {"map": "ARM", "format": "JPEG", "path": "textures/terrain/rock-ground/rock_ground_02_arm_1k.jpg", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_ground_02/rock_ground_02_arm_1k.jpg", "expectedBytes": 335500, "expectedMd5": "f00a928ac93cda266bac8596795b523b", "actualBytes": 335500, "dimensions": "1024x1024", "actualFormat": "JPEG", "sha256": "967ef2cf461484337464b28c800d1869fcfe6f7ae617e83427a5d9ec047db54e", "md5Match": true, "validation": "Image opened successfully"}
+      ],
+      "modificationHistory": "No modifications performed by this milestone; source quality preserved."
+    },
+    {
+      "identifier": "kloofendal_overcast_puresky",
+      "name": "Kloofendal Overcast (Pure Sky)",
+      "creator": "Greg Zaal",
+      "sourceUrl": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+      "license": "CC0 1.0 Universal",
+      "licenseSource": "https://polyhaven.com/license",
+      "resolution": "1K",
+      "files": [
+        {"map": "HDR panorama", "format": "Radiance HDR", "path": "sky/kloofendal_overcast_puresky_1k.hdr", "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_overcast_puresky_1k.hdr", "expectedBytes": 1174053, "expectedMd5": "d5c53f6432193893e7dc17eb65e67409", "actualBytes": 1174053, "dimensions": "1024x512", "actualFormat": "Radiance HDR", "sha256": "5f98aa01d43a49cd899299751a978b3e5559a76300198b5dd2d9c68ecc4ad130", "md5Match": true, "validation": "Header valid; full pixel decode pending rendering integration"}
+      ],
+      "modificationHistory": "No modifications performed by this milestone; source quality preserved."
+    },
+    {
+      "identifier": "gravel-rally-extracted-vegetation",
+      "name": "Gravel Rally tree pack — selected summer vegetation",
+      "creator": "Deni S. (deni_spa), operator supplied",
+      "sourceUrl": "https://sketchfab.com/3d-models/gravel-rally-tree-pack-27-trees-3-seasons-65da19fc1a4449a988f8dbaf2513ae59",
+      "sourceUrlStatus": "Verified against the official Sketchfab model page on 2026-12-15.",
+      "license": "CC BY 4.0",
+      "licenseSource": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseReference": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseVerification": "Official Sketchfab model page states CC BY 4.0 and requires credit to 'Deni S., Gravel Rally tree pack' with a link to the model page; verified 2026-12-15.",
+      "attribution": "Gravel Rally tree pack (27 trees, 3 seasons) by Deni S. (deni_spa), licensed under CC BY 4.0. Source: https://sketchfab.com/3d-models/gravel-rally-tree-pack-27-trees-3-seasons-65da19fc1a4449a988f8dbaf2513ae59. Modifications: six models extracted; hierarchy transforms, ground-foot centring, envelope-limited scaling, recolouring, alpha correction and runtime silhouette-atlas baking applied.",
+      "originalSourceSha256": "9F6576CD95A9D177A2F348F6107B729378CF67EECF464CC32AB021198200DE3E",
+      "originalSourceSha256Evidence": "Operator supplied; original source not rehashed in this session.",
+      "speciesNote": "Plane, Oak, Locust, Hornbeam, Sapling and Bush are supplied pack labels, not verified native Western Ghats species.",
+      "modificationHistory": "Operator extracted six individual GLBs before SZ-04R.2; extraction tool/version and any pre-extraction transformations were not recorded. The GLBs were left intact in SZ-04R.2. Runtime applies complete node hierarchy transforms, ground-foot centering, uniform envelope-limited scaling, recolouring and alpha correction, and derives eight-view silhouette atlases in GPU memory for distant rendering. Embedded source materials and alpha cutoffs are retained for full-detail rendering. No decimation or species authentication is claimed.",
+      "validation": "Operator-executed glTF validation: all six zero errors, zero warnings. Not rerun here.",
+      "inspectionStatus": "Offline bounds, hierarchy and geometry counts pending blocked shell inspection; runtime inspects decoded world-space bounds before instancing and logs normalized bounds.",
+      "files": [
+        {"path":"models/trees/tree-01.glb","name":"Plane, summer","format":"GLB","expectedBytes":1007752,"sizeEvidence":"operator supplied","sha256":null,"geometryCounts":null},
+        {"path":"models/trees/tree-02.glb","name":"Oak, summer","format":"GLB","expectedBytes":1020248,"sizeEvidence":"operator supplied","sha256":null,"geometryCounts":null},
+        {"path":"models/trees/tree-03.glb","name":"Locust, summer","format":"GLB","expectedBytes":1142504,"sizeEvidence":"operator supplied","sha256":null,"geometryCounts":null},
+        {"path":"models/trees/tree-04.glb","name":"Hornbeam, summer","format":"GLB","expectedBytes":909084,"sizeEvidence":"operator supplied","sha256":null,"geometryCounts":null},
+        {"path":"models/trees/sapling-01.glb","name":"Sapling, summer","format":"GLB","expectedBytes":565196,"sizeEvidence":"operator supplied","sha256":null,"geometryCounts":null},
+        {"path":"models/trees/bush-01.glb","name":"Bush, summer","format":"GLB","expectedBytes":565332,"sizeEvidence":"operator supplied","sha256":null,"geometryCounts":null}
+      ]
+    }
+  ],
+  "documentedTextureAndSkyBytes": 15654729,
+  "reportedEstimateBytes": 10270000,
+  "futureBalancedBudgetBytes": 8000000,
+  "localValidationSource": "Historical operator-supplied PowerShell validation output for the original ten files; not a new SZ-04R.2 audit",
+  "jpegReadability": "Original 9/9 opened successfully (historical)",
+  "jpegDimensions": "1024x1024 for the original nine JPEG files (historical)",
+  "hdrHeaderValidation": "passed",
+  "hdrPixelDecode": "pending rendering integration",
+  "officialApiComparison": "10/10 byte counts match; 10/10 MD5 hashes match; no mismatches reported",
+  "newGrassAndRoadBytes": 5109305,
+  "totalActualBytes": null,
+  "documentedVegetationBytes": 5210116,
+  "documentedAssetPayloadBytes": 20864845,
+  "payloadScope": "22 listed asset files, excluding manifest.json and generated runtime atlases. Actual recursive disk measurement pending.",
+  "operatorReportedEnvironmentTotalBytes": 15654729,
+  "budgetReconciliationNote": "Resolved arithmetic error: the six grass/road expectedBytes sum to 5,109,305, not the previously stated 4,109,305. Adding the original ten files (10,545,424) yields 15,654,729, exactly matching the operator report. The six supplied GLBs add 5,210,116, yielding 20,864,845 documented payload bytes. This exceeds the historical 8 MB target; no delivery reduction or actual local enumeration is claimed.",
+  "historicalGitEvidence": {"branch": "feature/cinematic-overhaul", "status": "?? docs/ASSET_LICENSES.md; ?? docs/SZ-04A.2A.1.md; ?? public/; no tracked source modifications reported; git diff --stat and git diff --check produced no output", "publicRecursiveInspection": "Available file listing showed only manifest.json and the ten approved assets; no unexpected files found."}
+}

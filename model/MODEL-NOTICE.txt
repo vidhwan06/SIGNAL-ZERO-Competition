@@ -1,0 +1,6 @@
+SIGNAL ZERO public release — AURA Vision model bundle
+
+Model: Ultralytics YOLO11n one-class building detector, exported to static FP32 OpenVINO IR.
+Licence: AGPL-3.0. See the release LICENSE and THIRD_PARTY_NOTICES.md. No Enterprise licence is claimed.
+The validated best.xml and best.bin weights are unchanged. Local training paths were removed from metadata; metadata checksums are recomputed in ai/inference/model_bundles.json.
+The corresponding application, training, evaluation, export and inference source is included in this release.

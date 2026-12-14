@@ -1,0 +1,9 @@
+{
+  "selectedUtc": "2026-12-13T17:36:30.615841+00:00",
+  "policy": "Candidate best.pt selected solely by validation fitness; pilot fixed comparator; no test tuning",
+  "candidate": "ORIGINAL_REPO/runs\\aura-vision\\sz05c1-yolo11n-cpu-seed20261213\\weights\\best.pt",
+  "candidateSha256": "7FB2605EC917B6F46497EA32E1B5C588713D43F4AAA43BCA2E93B9DFEE1F4F9D",
+  "pilot": "ORIGINAL_REPO/runs\\aura-vision\\pilot-seed-422\\weights\\best.pt",
+  "pilotSha256": "1EE87A937A3AD60E6BC3F151EDC2BAB161F0D94A3EF5DA91A48470F7C2BD8E3A",
+  "manifestSha256": "F23FA8050A1E8AA1EEC4D753AD8E4D5F98ED35A9F7B362B8491870FFB0770706"
+}

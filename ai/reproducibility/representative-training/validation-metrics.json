@@ -1,0 +1,97 @@
+{
+  "status": "complete",
+  "weights": "ORIGINAL_REPO/runs\\aura-vision\\sz05c1-yolo11n-cpu-seed20261213\\weights\\best.pt",
+  "weights_sha256": "7fb2605ec917b6f46497ea32e1b5c588713d43f4aaa43bca2e93b9dfee1f4f9d",
+  "manifest_sha256": "f23fa8050a1e8aa1eec4d753ad8e4d5f98ed35a9f7b362b8491870ffb0770706",
+  "evaluation_entrypoint_sha256": "65c21a0128c4720ce469785541cd8536bbbf1ae3d01f9e71b12f0400c9e41c23",
+  "checkpoint_selection_confirmed": false,
+  "dataset_yaml": "ORIGINAL_REPO/runs\\aura-vision\\sz05b3-recovery-20261213-204707-254\\dataset.yaml",
+  "dataset_counts": {
+    "train": 105,
+    "validation": 25,
+    "test": 20
+  },
+  "ultralytics_version": "8.3.0",
+  "torch_version": "2.5.1+cpu",
+  "device": "cpu",
+  "prediction_confidence_threshold": 0.25,
+  "raw_count_iou_threshold": 0.5,
+  "training_duration_seconds": 789.7103933000035,
+  "training_summary": "ORIGINAL_REPO/runs\\aura-vision\\sz05c1-yolo11n-cpu-seed20261213\\training_summary.json",
+  "test_split_policy": "Held-out test is evaluated once after checkpoint selection; do not tune against these metrics.",
+  "results": {
+    "validation": {
+      "split": "validation",
+      "image_count": 25,
+      "metrics": {
+        "precision": 0.956286218147916,
+        "recall": 0.9945830174020671,
+        "map50": 0.9932608695652173,
+        "map50_95": 0.7809651005044438
+      },
+      "raw_counts": {
+        "ground_truth": 22,
+        "predictions": 22,
+        "true_positives": 21,
+        "false_positives": 1,
+        "missed_buildings": 1,
+        "negative_images": 5,
+        "negative_images_with_false_positives": 0,
+        "false_positives_on_negative_images": 0,
+        "negative_image_fp_rate": 0.0,
+        "raw_precision_at_conf_threshold": 0.9545454545454546,
+        "raw_recall_at_conf_threshold": 0.9545454545454546
+      },
+      "object_strata_at_conf_threshold": {
+        "near": {
+          "ground_truth": 15,
+          "true_positives": 15,
+          "missed_buildings": 0,
+          "recall": 1.0
+        },
+        "medium": {
+          "ground_truth": 6,
+          "true_positives": 6,
+          "missed_buildings": 0,
+          "recall": 1.0
+        },
+        "distant": {
+          "ground_truth": 1,
+          "true_positives": 0,
+          "missed_buildings": 1,
+          "recall": 0.0
+        },
+        "occluded": {
+          "ground_truth": 19,
+          "true_positives": 18,
+          "missed_buildings": 1,
+          "recall": 0.9473684210526315
+        },
+        "clipped": {
+          "ground_truth": 3,
+          "true_positives": 3,
+          "missed_buildings": 0,
+          "recall": 1.0
+        }
+      },
+      "strata_policy": "Object recall/TP/FN only; overlapping occluded/clipped tags. AP and precision are whole-split metrics, not attributed to GT strata.",
+      "negative_images_with_false_positives": [],
+      "missed_buildings": [
+        {
+          "split": "validation",
+          "image": "f136-a2.png",
+          "ground_truth_index": 1,
+          "xyxy": [
+            230.1078048,
+            246.0205152,
+            241.341872,
+            254.047376
+          ]
+        }
+      ],
+      "per_image_predictions": "ORIGINAL_REPO/runs\\aura-vision\\sz05c1-candidate-validation\\per-image\\validation.json",
+      "annotated_previews": "ORIGINAL_REPO/runs\\aura-vision\\sz05c1-candidate-validation\\previews\\validation",
+      "ultralytics_validation_seconds": 1.9000456999929156
+    }
+  }
+}

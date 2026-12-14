@@ -1,0 +1,20 @@
+{
+    "original_dataset_manifest_sha256":  "f23fa8050a1e8aa1eec4d753ad8e4d5f98ed35a9f7b362b8491870ffb0770706",
+    "sanitized_dataset_manifest_sha256":  "f94fc59e8f3573b621307066a4abb68a283861bc04fd064fcc1b77e79db9300f",
+    "checkpoint_sha256":  "7fb2605ec917b6f46497ea32e1b5c588713d43f4aaa43bca2e93b9dfee1f4f9d",
+    "dataset_images":  150,
+    "dataset_labels":  150,
+    "train":  105,
+    "validation":  25,
+    "test":  20,
+    "audio_assets":  9,
+    "main_menu_music":  false,
+    "windows_zip_sha256":  "6f849eeba40277e05a32e46c67f2e29630df9230bde803cb0dfc2188f8cb99d0",
+    "windows_zip_verified_files":  3100,
+    "model_sha256":  {
+                         "best.xml":  "da9dc10ad21c8c66ef4c77ead94eb242407d67c2621ea2e12baf1e64387cde64",
+                         "best.bin":  "e536d78dd3312270abfd939b35d0628c8ce34ee694febb55b62fc550c1ddf1e0",
+                         "model_metadata.json":  "10b6b770506599ec02b4f761e2902993f0b9f5e9c320adccce513d43b8ea1d84",
+                         "metadata.yaml":  "6ddffac69fa3fa577feaa668a66a01400553b79ff081b58dc4f647897fe4b79f"
+                     }
+}

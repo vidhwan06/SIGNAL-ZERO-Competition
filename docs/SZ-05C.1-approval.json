@@ -1,0 +1,50 @@
+{
+  "format": "sz05c1-operator-approval-v1",
+  "recorded_date": "2026-12-13",
+  "dataset": "runs/aura-vision/sz05b3-recovery-20261213-204707-254",
+  "decision": "approved-by-operator",
+  "authority": "Explicit operator instruction in SZ-05C.1 task; reviewer identity and exact review time not supplied",
+  "statement": "The operator has completed manual visual review of all 150 accepted dataset images and confirmed all seven manual acceptance checks passed.",
+  "accepted_images_reviewed": 150,
+  "manual_acceptance_checks_passed": 7,
+  "automated_visual_inspection_performed": false,
+  "supported_mechanism": "Dataset manifest.json top-level manualReview=approved-by-operator",
+  "preservation": "Only top-level manifest manualReview changed from pending. Per-frame records, image bytes, labels, original metadata and historical capture provenance remain untouched.",
+  "identity": {
+    "format": "sz05b2-representative-v1",
+    "annotation_policy": "projected-triangles-amodal-v2",
+    "seed": 20261213,
+    "branch": "feature/astra-cinematic-rebuild",
+    "capture_git_checkpoint": "152e1e47b16b47a52d6fe1009dd9b4a435eaad2f",
+    "original_source": "runs/aura-vision/sz05b2-pilot-20261213-200514-589",
+    "recorded_source_manifest_sha256": "fda3f53af8737a3680d106457d21c9009353e1ca424fca6f3da1a8c123adb0c4",
+    "recorded_recovery_plan_sha256": "905cc59d63cf09696fa3511c0355cac0a87e63ea4338abdb151bc2e98f38c716",
+    "accepted_byte_hashes": "manifest.json frames[*]: originalSha256, imageSha256, labelSha256, modelRgbSha256 and fingerprint.rgbSha256; recovery.preservedFiles also retains 548 preserved file hashes",
+    "split_identities": "manifest.json frames[*]: id, index, sceneGroup, session, split, image, annotation; documented route allocation in SZ-05C.1.md"
+  },
+  "technical_evidence": {
+    "source": "Existing execution.json plus explicit operator acceptance, not a new agent validation run",
+    "status": "complete",
+    "validator": "passed",
+    "images": 150,
+    "building_boxes": 135,
+    "positive_images": 110,
+    "negative_images": 40,
+    "split_counts": {"train": 105, "validation": 25, "test": 20},
+    "coverage_gates_passed": 7,
+    "near_accepted_pairs": 0,
+    "exact_cross_split_pairs": 0,
+    "recovery_execution_seconds": 155.377,
+    "new_attempts": 14,
+    "recovered_slots": 13,
+    "cumulative_attempts": 381,
+    "cumulative_execution_seconds": 1418.846,
+    "cumulative_storage_bytes": 1719395077,
+    "source_and_protected_files_unchanged_in_capture_report": true
+  },
+  "fresh_verification": {
+    "dataset_validator": "policy-blocked before execution; authorized operator rerun required after approval-state compatibility fix",
+    "approved_manifest_and_local_pretrained_sha256": "not freshly measured; exact freeze commands in SZ-05C.1.md",
+    "training_authorized": false
+  }
+}

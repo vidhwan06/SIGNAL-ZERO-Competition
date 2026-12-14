@@ -1,0 +1,760 @@
+[
+  {
+    "image": "images/validation/f015-a3.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        600.9392,
+        297.7126144,
+        640.0,
+        349.009792
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.8935022354125977,
+        "xyxy": [
+          600.8553466796875,
+          299.06048583984375,
+          640.0,
+          350.2860107421875
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9481039597772303,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f016-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        296.5872064,
+        302.816448,
+        342.3014336,
+        344.5927168
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9933939576148987,
+        "xyxy": [
+          293.86846923828125,
+          301.68084716796875,
+          342.01971435546875,
+          343.972900390625
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9005448220460409,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f017-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        285.51870080000003,
+        299.9414368,
+        354.2472,
+        354.04778560000005
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9897053837776184,
+        "xyxy": [
+          286.904296875,
+          299.0726623535156,
+          354.03125,
+          354.3972473144531
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9556811913041261,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f018-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        262.513744,
+        286.177024,
+        375.2666336,
+        378.32961280000006
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9946770668029785,
+        "xyxy": [
+          262.92169189453125,
+          286.4480895996094,
+          375.67926025390625,
+          375.6264343261719
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9608207929147632,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f028-a0.png",
+    "ground_truth_count": 0,
+    "prediction_count": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": true,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [],
+    "predictions": []
+  },
+  {
+    "image": "images/validation/f045-a6.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        281.0538528,
+        297.40696320000006,
+        358.1084256,
+        353.9300096
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.998627781867981,
+        "xyxy": [
+          280.048095703125,
+          297.40069580078125,
+          355.9141845703125,
+          355.57147216796875
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9325840838545255,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f046-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        286.47507840000003,
+        300.1481664,
+        353.589472,
+        353.2502976
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9866709113121033,
+        "xyxy": [
+          287.8460693359375,
+          299.66912841796875,
+          352.796630859375,
+          353.6566162109375
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9523920396577127,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f047-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        277.8702912,
+        284.5280032,
+        368.2949696,
+        372.6859744
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9596774578094482,
+        "xyxy": [
+          278.78460693359375,
+          284.433837890625,
+          363.77679443359375,
+          371.49658203125
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9263114233844754,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f048-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        297.6577664,
+        302.94440960000003,
+        343.26028800000006,
+        344.1021696
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.4521346688270569,
+        "xyxy": [
+          297.60601806640625,
+          303.9886779785156,
+          342.30059814453125,
+          341.7718811035156
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.8977548046982762,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f058-a0.png",
+    "ground_truth_count": 0,
+    "prediction_count": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": true,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [],
+    "predictions": []
+  },
+  {
+    "image": "images/validation/f075-a6.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        291.1593536,
+        296.8404288,
+        352.11873919999994,
+        355.0757696
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9873026609420776,
+        "xyxy": [
+          290.17041015625,
+          296.9618835449219,
+          352.8087158203125,
+          353.6186218261719
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9475042917774785,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f076-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        273.1675424,
+        285.8996416,
+        368.20696000000004,
+        375.03630719999995
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.7199402451515198,
+        "xyxy": [
+          273.2218017578125,
+          288.2059020996094,
+          370.57269287109375,
+          384.0123596191406
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.8635560049434148,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f077-a2.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        297.76207039999997,
+        303.96741760000003,
+        342.9667104,
+        343.36805760000004
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9759908318519592,
+        "xyxy": [
+          298.1136779785156,
+          303.947509765625,
+          342.3290710449219,
+          345.991943359375
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9178744410456878,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f078-r1-a1.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        308.662368,
+        312.72230079999997,
+        331.1044672,
+        331.11242559999994
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9668470621109009,
+        "xyxy": [
+          309.21771240234375,
+          312.8406677246094,
+          331.91595458984375,
+          331.6160583496094
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.911013890981916,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f088-a1.png",
+    "ground_truth_count": 0,
+    "prediction_count": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": true,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [],
+    "predictions": []
+  },
+  {
+    "image": "images/validation/f105-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        270.07597760000004,
+        288.3820544,
+        366.51688,
+        373.1469184
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.5492569208145142,
+        "xyxy": [
+          270.7706298828125,
+          288.96197509765625,
+          368.6640625,
+          381.27435302734375
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.880803360289565,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f106-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        294.02232000000004,
+        301.2709504,
+        344.90903360000004,
+        347.38672640000004
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9573879241943359,
+        "xyxy": [
+          292.1131286621094,
+          301.7802429199219,
+          344.1513977050781,
+          347.9432678222656
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.9283301506453248,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f107-r1-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        309.13822400000004,
+        312.64109120000006,
+        330.58696,
+        330.777776
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9704676866531372,
+        "xyxy": [
+          309.5838623046875,
+          311.2117919921875,
+          329.965576171875,
+          330.0018310546875
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.8462265803886296,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f108-a0.png",
+    "ground_truth_count": 2,
+    "prediction_count": 2,
+    "true_positives": 2,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        592.4465568,
+        299.0023104,
+        639.9999968,
+        354.8940352
+      ],
+      [
+        192.79399679999997,
+        166.6121088,
+        213.3843968,
+        184.6256896
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.8884451985359192,
+        "xyxy": [
+          597.7726440429688,
+          298.68048095703125,
+          640.0,
+          339.87274169921875
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.6460388585794875,
+        "outcome": "true_positive"
+      },
+      {
+        "class": "building",
+        "confidence": 0.5685521364212036,
+        "xyxy": [
+          191.52096557617188,
+          166.27410888671875,
+          212.69161987304688,
+          185.02471923828125
+        ],
+        "matched_ground_truth": 1,
+        "iou": 0.8754044980906099,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f118-a3.png",
+    "ground_truth_count": 0,
+    "prediction_count": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": true,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [],
+    "predictions": []
+  },
+  {
+    "image": "images/validation/f135-a1.png",
+    "ground_truth_count": 1,
+    "prediction_count": 2,
+    "true_positives": 1,
+    "false_positives": 1,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        293.11613439999996,
+        303.0660256,
+        347.77835519999996,
+        347.03881920000003
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.6712719202041626,
+        "xyxy": [
+          270.388671875,
+          299.70599365234375,
+          346.4659423828125,
+          347.42559814453125
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.6360857644345186,
+        "outcome": "true_positive"
+      },
+      {
+        "class": "building",
+        "confidence": 0.4209058880805969,
+        "xyxy": [
+          246.32867431640625,
+          302.67523193359375,
+          345.74822998046875,
+          377.31011962890625
+        ],
+        "matched_ground_truth": null,
+        "iou": 0.0,
+        "outcome": "false_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f136-a2.png",
+    "ground_truth_count": 2,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 1,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        309.5166048,
+        313.2350688,
+        330.12709440000003,
+        330.5703968
+      ],
+      [
+        230.1078048,
+        246.0205152,
+        241.341872,
+        254.047376
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.8575240969657898,
+        "xyxy": [
+          310.2025146484375,
+          312.3387451171875,
+          330.6436767578125,
+          331.5225830078125
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.8548839756911519,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f137-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        593.2116960000001,
+        296.3517056,
+        640.0000032,
+        349.9478656
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9883205890655518,
+        "xyxy": [
+          590.3711547851562,
+          297.6209411621094,
+          639.0870971679688,
+          350.2903137207031
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.8980639268714475,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f138-r1-a0.png",
+    "ground_truth_count": 1,
+    "prediction_count": 1,
+    "true_positives": 1,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": false,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [
+      [
+        286.6346528,
+        298.6898336,
+        355.0157024,
+        352.83901119999996
+      ]
+    ],
+    "predictions": [
+      {
+        "class": "building",
+        "confidence": 0.9724351763725281,
+        "xyxy": [
+          291.24359130859375,
+          298.55224609375,
+          354.37213134765625,
+          350.91168212890625
+        ],
+        "matched_ground_truth": 0,
+        "iou": 0.8882450913222417,
+        "outcome": "true_positive"
+      }
+    ]
+  },
+  {
+    "image": "images/validation/f148-a0.png",
+    "ground_truth_count": 0,
+    "prediction_count": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "missed_buildings": 0,
+    "negative_image": true,
+    "false_positive_on_negative": false,
+    "ground_truth_xyxy_pixels": [],
+    "predictions": []
+  }
+]

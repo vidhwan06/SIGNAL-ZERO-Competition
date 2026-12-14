@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: var(--sz-obsidian); color: var(--sz-mist-white); font-family: var(--sz-font-body); }
+.game { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.game canvas { position: absolute; inset: 0; }
+.snapshot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* Opt-in development instruments share a single scrollable peripheral dock. */
+.hud-devtools { position: absolute; z-index: 3; top: 236px; left: 24px; width: 330px; max-height: calc(100% - 550px); overflow-y: auto; background: var(--sz-surface); border: var(--sz-border-solid); border-radius: var(--sz-radius-sm); scrollbar-width: thin; }
+.hud-devtools > summary { padding: 8px 12px; cursor: pointer; font: var(--sz-type-label-sm); color: var(--sz-on-surface-muted); }
+.hud-devtools > summary:focus-visible { outline: 2px solid var(--sz-primary); outline-offset: -3px; }
+.hud-devtools-content { padding: 0 10px 10px; display: grid; gap: 12px; }
+.vision-capture { padding: 12px; display: grid; gap: 9px; background: var(--sz-surface-container-low); border: var(--sz-border-solid); color: var(--sz-mist-white); font: var(--sz-type-mono-sm); }
+.vision-capture > b { color: var(--sz-on-surface-muted); font: var(--sz-type-label-sm); letter-spacing: .5px; }
+.vision-capture label { display: flex; align-items: center; gap: 6px; }
+.vision-capture input[type=range] { width: 100px; accent-color: var(--sz-primary); }
+.vision-capture input[type=number], .vision-capture select { width: 105px; padding: 3px; background: var(--sz-graphite); color: var(--sz-mist-white); border: var(--sz-border-solid); font: inherit; }
+.vision-capture small { font: var(--sz-type-label-sm); line-height: 1.4; color: var(--sz-on-surface-muted); }
+.vision-capture progress { width: 100%; height: 8px; accent-color: var(--sz-primary); }
+.vision-capture .dataset-error { color: var(--sz-critical); }
+.dataset-preview { position: relative; width: 100%; aspect-ratio: 1; background: var(--sz-obsidian); }
+.dataset-preview img, .dataset-preview svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.dataset-preview svg { overflow: visible; pointer-events: none; }
+.dataset-preview rect { fill: rgb(98 217 197 / 10%); stroke: var(--sz-primary); stroke-width: .006; }
+@media (min-width: 1600px) and (min-height: 900px) { .hud-devtools { top: 270px; left: 32px; width: 368px; max-height: calc(100% - 620px); } }
