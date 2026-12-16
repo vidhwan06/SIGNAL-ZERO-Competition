@@ -48,3 +48,32 @@ The model is derived from Ultralytics YOLO11n and is declared AGPL-3.0. No Enter
 ## Notices and limits
 
 When offering the Windows download, provide the public Corresponding Source repository URL alongside it; the public repository URL is not yet available. Remaining limitations: full runtime/model redistribution compliance has not been concluded; fresh-clone reproduction and clean-machine compatibility were not verified; the targeted privacy scan is not a comprehensive privacy review. Contributor consent was previously obtained; keep private consent records out of the release. See [Third-Party Notices](THIRD_PARTY_NOTICES.md), [AGPL release plan](docs/SZ-AGPL-RELEASE-PLAN.md) and [publication audit](docs/SZ-PUBLICATION-AUDIT.md). Do not publish the original repository history.
+
+Team VECNA — Contributors
+
+Game for Good 2026 | Intel × CMRIT
+
+Project: SIGNAL ZERO — Beyond the Last Tower
+Track: Humanity XP — Open Innovation (Track 3)
+Institution: CMR Institute of Technology, Bengaluru
+Department: Computer Science and Engineering
+
+Team Members and Contributions
+
+Team Member	Role	Contributions
+Vidhwan G	Team Lead & Lead Developer	Core game development, system architecture, 3D environment, gameplay mechanics, AI/ML development, Intel OpenVINO integration, performance optimization and deployment.
+Vachana G	Audio Development	Game audio, sound effects, environmental ambience and audio integration.
+Veena Mahita	Documentation & Testing	Project documentation, gameplay testing, quality assurance and validation.
+
+Collaborative Development
+
+SIGNAL ZERO was developed collaboratively by Team VECNA, combining software engineering, artificial intelligence, audio development, documentation and quality assurance to deliver an immersive disaster-response gaming experience.
+
+Repository and Contribution History
+
+This repository represents the curated public competition release of SIGNAL ZERO.
+
+The original development repository contains the project’s detailed development history and individual team contributions. A separate public repository was prepared to support responsible asset distribution and licensing requirements.
+
+As a result, the commit history of this public repository does not fully reflect the contributions of every team member. All members are acknowledged above for their respective work.
+
